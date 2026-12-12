@@ -1,8 +1,0 @@
-services:
-  hayashi-production:
-    build:
-      context: ../../
-      dockerfile: docker/production/Dockerfile
-    image: hayashi-production
-    ports:
-      - "3003:3000"

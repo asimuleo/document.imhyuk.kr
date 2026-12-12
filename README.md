@@ -4,9 +4,9 @@
 
 This is a blog created with [Nextra](https://nextra.site).
 
-[**Live Demo →**](https://hayashi-pool.vercel.app/)
+[**Live Demo →**](https://document.imhyuk.kr/)
 
-[![](.github/screenshot.png)](https://hayashi-pool.vercel.app/)
+[![](.github/screenshot.png)](https://document.imhyuk.kr/)
 
 ## Local Development
 
@@ -26,41 +26,9 @@ This is a blog created with [Nextra](https://nextra.site).
 3. https://simpleicons.org/?q=c
 
 
-# With Docker - Multiple Deployment Environments
- 
-Based on the [deployment documentation](https://nextjs.org/docs/deployment#docker-image).
-
-Enter the values in the `.env.development`, `.env.staging`, `.env.production` files to be used for each environments.
-
-## Using Docker and Makefile
-
-### Development environment - for doing testing
-```
-make build-development
-make start-development
-```
-Open http://localhost:3001
-
-
-### Staging environment - for doing UAT testing
-```
-make build-staging
-make start-staging
-```
-Open http://localhost:3002
-
-
-### Production environment - for users
-```
-make build-production
-make start-production
-```
-Open http://localhost:3003
-
-
 ## Vercel 업로드시 주의사항
 
-_meta.json 이 캐싱되어서 제대로 빌드되지 않는 버그가 있습니다.  
+_meta 파일이 캐싱되어서 제대로 빌드되지 않는 버그가 있습니다.  
 빌드 로그에 다음과 같은 문구가 표기되어야지만 제대로 빌드가 됩니다.
 
 - `Skipping build cache, deployment was triggered without cache.`
