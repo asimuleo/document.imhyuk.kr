@@ -1,20 +1,18 @@
-import {useRouter} from 'next/router'
+'use client'
 
-export const ActiveLink = ({children, num, title}) => {
-    const router = useRouter()
+import Link from 'next/link'
+import { usePathname } from 'next/navigation'
 
-    const href = router.asPath + '/' + num
+export const ActiveLink = ({ num, title }) => {
+    const pathname = usePathname()
+    const href = pathname + '/' + num
 
-    const handleClick = (e) => {
-        e.preventDefault()
-        router.push(href)
-    }
     return (
-        <a href={href} onClick={handleClick} className={"nx-mx-2 nx-p-1 w-max inline-block"}>
-            <div className={"nx-flex nx-flex-col nx-justify-center leading-tight"}>
+        <Link href={href} className={"mx-2 p-1 w-max inline-block"}>
+            <div className={"flex flex-col justify-center leading-tight"}>
                 <div className={"text-xs text-blue-500 font-thin"}>{num}</div>
                 <div className={"text-blue-500"}>{title}</div>
             </div>
-        </a>
+        </Link>
     )
 }

@@ -1,0 +1,18 @@
+diff --git a/dist/layout.js b/dist/layout.js
+index 57a511faacf75820f822be305d66c61494ca998a..eeec6323d0d430b1a180e0c554c54c3d7c3597dd 100644
+--- a/dist/layout.js
++++ b/dist/layout.js
+@@ -27,8 +27,11 @@ const Layout = (t0) => {
+     const {
+       data: t12,
+       error
+-    } = LayoutPropsSchema.safeParse(themeConfig);
+-    data = t12;
++    } = LayoutPropsSchema.safeParse({ ...themeConfig, children });
++    if (t12) {
++      const { children: _children, ...t13 } = t12;
++      data = t13;
++    }
+     if (error) {
+       throw z.prettifyError(error);
+     }
