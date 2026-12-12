@@ -4,9 +4,9 @@
 
 This is a blog created with [Nextra](https://nextra.site).
 
-[**Live Demo →**](https://hayashi-pool.vercel.app/)
+[**Live Demo →**](https://document.imhyuk.kr/)
 
-[![](.github/screenshot.png)](https://hayashi-pool.vercel.app/)
+[![](.github/screenshot.png)](https://document.imhyuk.kr/)
 
 ## Local Development
 
