@@ -9,7 +9,7 @@ export default {
   "muleo": {
     "title": "muleo ↗",
     "type": "page",
-    "href": "https://muleo.site"
+    "href": "https://muleo.imhyuk.kr/"
   },
   "index": {
     "title": "소개하기"

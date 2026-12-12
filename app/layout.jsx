@@ -43,7 +43,7 @@ const footer = (
           target="_blank"
           rel="noopener noreferrer"
           title="vercel.com homepage"
-          href="https://vercel.com?utm_source=muleo.site"
+          href="https://vercel.com?utm_source=muleo.imhyuk.kr"
         >
           <span>Powered by</span>
           <svg height={20} viewBox="0 0 283 64" fill="none">
