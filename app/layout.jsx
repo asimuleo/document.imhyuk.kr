@@ -93,7 +93,7 @@ export default async function RootLayout({ children }) {
           navbar={<Navbar logo={logo} projectLink="https://github.com/asimuleo" />}
           footer={footer}
           search={<Search placeholder="Search pool..." />}
-          docsRepositoryBase="https://github.com/asimuleo/blog/tree/blog"
+          docsRepositoryBase="https://github.com/asimuleo/document.imhyuk.kr/blob/main"
           editLink="같이 이 페이지를 편집! (Edit) →"
           feedback={{ content: '이게 이상해요! (Issues) →', labels: 'feedback' }}
           toc={{ backToTop: true, title: '목차' }}
